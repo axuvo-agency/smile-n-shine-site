@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1a20" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#eef2ef" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no">
+<title>Smile-n-Shine Complete Dental Care, Kakkanad</title>
+<meta name="claude:search" content="Multi-page concept website for Smile-n-Shine Complete Dental Care, a dental clinic in Kakkanad, Kochi. Pages cover home, treatments, nine specialists, a patient guide that suggests the right specialist, about the clinic and an appointment request page that opens WhatsApp. Dark, cinematic design with a cursor-driven light effect, similar to award-style studio sites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1a20;--bg2:#0f2830;--fg:#eef2ef;--mut:#93aaa8;--line:rgba(238,242,239,.16);--hi:#f4fffb;--lo:rgba(238,242,239,.4);--glow:143,211,201;--lip:#b5566a;--mouth:#2a0d14;
+--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef2ef;--bg2:#e0e9e5;--fg:#0a1a20;--mut:#4d6663;--line:rgba(10,26,32,.18);--hi:#0a1a20;--lo:rgba(10,26,32,.4);--glow:20,150,135;--lip:#c46a7d;--mouth:#3a1219;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#0a1a20}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid rgb(var(--glow));outline-offset:4px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+#bar{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:rgb(var(--glow));z-index:60}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 70%,transparent)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:49}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font:400 26px/1 var(--serif)}
+nav{display:flex;gap:34px;align-items:center;font-size:15px}
+nav a:not(.btn){color:var(--mut);transition:color .2s}nav a:not(.btn):hover{color:var(--fg)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:99px;border:1px solid var(--line);font-weight:500;font-size:15px;transition:background .3s,color .3s,border-color .3s;will-change:transform}
+.btn.fill{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.btn:hover{border-color:rgb(var(--glow))}.btn.fill:hover{background:rgb(var(--glow));border-color:rgb(var(--glow));color:#0a1a20}
+.lit{background:radial-gradient(circle 300px at var(--x,30%) var(--y,40%),var(--hi),var(--lo) 72%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{position:relative;min-height:calc(100svh - 68px);display:flex;flex-direction:column;justify-content:center;padding:60px 0 80px;overflow:hidden}
+#sp{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative}
+h1{font:400 clamp(42px,8.8vw,140px)/.9 var(--serif);letter-spacing:-.025em;margin:0}
+h1 span{display:block;overflow:hidden;padding-bottom:.08em}
+h1 span i{display:block;font-style:normal;transform:translateY(105%);animation:up 1.2s cubic-bezier(.2,.8,.2,1) forwards}
+h1 span:nth-child(2) i{animation-delay:.15s;font-style:italic}
+@keyframes up{to{transform:none}}
+.heroRow{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:clamp(36px,6vw,80px);flex-wrap:wrap}
+.heroRow p{max-width:440px;margin:0;color:var(--mut);font-size:19px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.chip{position:absolute;right:clamp(20px,4vw,48px);top:6px;display:flex;gap:12px;align-items:center;padding:10px 18px;border:1px solid var(--line);border-radius:99px;font-size:14px;color:var(--mut);backdrop-filter:blur(8px)}
+.chip b{color:var(--fg);font-weight:600}
+.mq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:22px 0}
+.mq div{display:inline-flex;gap:56px;animation:mq 38s linear infinite;padding-right:56px;font:italic 400 clamp(28px,3.6vw,48px)/1 var(--serif);color:var(--mut)}
+.mq div span::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:rgb(var(--glow));margin-left:56px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:clamp(80px,12vw,160px) 0}
+h2{font:400 clamp(44px,7vw,104px)/.95 var(--serif);letter-spacing:-.02em;margin:0 0 clamp(40px,6vw,80px);max-width:12em}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li{border-bottom:1px solid var(--line);cursor:pointer;position:relative}
+.list li::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:rgb(var(--glow));transform:scaleX(0);transform-origin:0 50%;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.list li:hover::after,.list li.open::after{transform:scaleX(1)}.list li:has(:focus-visible)::after{transform:scaleX(1)}
+.row{all:unset;box-sizing:border-box;display:flex;width:100%;justify-content:space-between;align-items:center;gap:24px;padding:28px 0;cursor:pointer}
+.row:focus-visible{outline:2px solid rgb(var(--glow));outline-offset:2px}
+.row h3{font:400 clamp(32px,4.8vw,68px)/1 var(--serif);margin:0;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.list li:hover h3,.list li.open h3{transform:translateX(18px)}
+.plus{width:46px;height:46px;flex:none;border:1px solid var(--line);border-radius:50%;position:relative;transition:transform .5s,background .3s}
+.plus::before,.plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:var(--fg);transform:translate(-50%,-50%)}
+.plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.list li:hover .plus,.list li.open .plus{transform:rotate(135deg);background:rgba(var(--glow),.2)}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.8,.2,1)}
+.more>div{overflow:hidden}.more p{margin:0 0 30px;max-width:560px;color:var(--mut);font-size:18px}
+.list li:hover .more,.list li.open .more{grid-template-rows:1fr}.list li:has(:focus-visible) .more{grid-template-rows:1fr}
+.lab{background:var(--bg2);position:relative}
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,6vw,100px);align-items:center}
+.stage{border:1px solid var(--line);border-radius:28px;padding:clamp(16px,3vw,40px);background:radial-gradient(120% 90% at 50% 0,rgba(var(--glow),.16),transparent 70%);position:relative;overflow:hidden}
+svg.smile{width:100%;height:auto;display:block}
+.tooth{transition:fill .7s ease}
+.gleam{position:absolute;inset:0;background:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-120%);pointer-events:none;mix-blend-mode:overlay}
+.gleam.go{animation:gl 1s ease}@keyframes gl{to{transform:translateX(120%)}}
+.ctl h2{font-size:clamp(40px,5vw,72px);margin-bottom:24px}
+.ctl p{color:var(--mut);margin:0 0 34px;max-width:430px}
+#sh{width:100%;appearance:none;height:2px;background:var(--line);outline-offset:10px;border-radius:2px}
+#sh::-webkit-slider-thumb{appearance:none;width:30px;height:30px;border-radius:50%;background:rgb(var(--glow));border:5px solid var(--bg2);box-shadow:0 0 0 1px rgb(var(--glow));cursor:grab}
+#sh::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:rgb(var(--glow));border:5px solid var(--bg2);cursor:grab}
+.shn{display:flex;justify-content:space-between;margin-top:16px;color:var(--mut);font-size:14px}
+#shl{font:italic 400 44px/1 var(--serif);margin:30px 0 8px}
+.small{font-size:13px;color:var(--mut)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.stats div{padding:48px 0 0;border-right:1px solid var(--line);padding-left:clamp(0px,3vw,40px)}
+.stats div:first-child{padding-left:0}.stats div:last-child{border:0}
+.stats b{display:block;font:400 clamp(60px,10vw,150px)/1 var(--serif)}
+.stats span{color:var(--mut);display:block;margin-top:10px;max-width:220px}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px)}
+.doc{border-top:1px solid var(--line);padding-top:26px}
+.doc h3{font:400 clamp(36px,4.4vw,60px)/1 var(--serif);margin:0 0 10px}
+.doc p{margin:0;color:var(--mut);max-width:400px}
+.quotes{display:grid;gap:0}
+.q{padding:36px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 200px;gap:30px;align-items:end}
+.q p{margin:0;font:400 clamp(26px,3.4vw,46px)/1.15 var(--serif);max-width:20em}
+.q span{color:var(--mut);font-size:14px;text-align:right}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px)}
+.visit h4{margin:0 0 8px;font:500 15px var(--sans);color:var(--mut)}
+.visit p{margin:0 0 30px;font-size:20px}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:6px 30px;font-size:20px;margin:0 0 30px}
+.hrs dt{color:var(--mut)}.hrs dd{margin:0}
+footer{padding:0 0 40px;overflow:hidden}
+.big{font:400 clamp(48px,15.5vw,300px)/.95 var(--serif);letter-spacing:-.035em;white-space:nowrap;margin:0 0 30px;padding-bottom:.08em}
+.fl{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:24px}
+.cur{position:fixed;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:1px solid rgba(var(--glow),.8);pointer-events:none;z-index:70;transition:width .3s,height .3s,margin .3s,background .3s,opacity .3s;opacity:0;mix-blend-mode:difference}
+.cur.on{opacity:1}.cur.big{width:84px;height:84px;margin:-42px 0 0 -42px;background:rgba(var(--glow),.2)}
+@media (max-width:860px){nav a:not(.btn){display:none}.split,.visit,.docs{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stats div{border:0;border-bottom:1px solid var(--line);padding:30px 0}.q{grid-template-columns:1fr}.q span{text-align:left}.chip{position:static;margin-bottom:30px;align-self:flex-start;width:max-content}.cur{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 span i{transform:none}html{scroll-behavior:auto}}
+.pearl{position:absolute;right:clamp(-60px,2vw,40px);top:12%;width:min(30vw,440px);aspect-ratio:1;border-radius:50%;pointer-events:none;background:radial-gradient(circle at var(--px,32%) var(--py,28%),#fff 0,#e9fbf7 4%,#8fd3c9 22%,#3b7f88 52%,#164650 80%,#0b2a31 100%);box-shadow:0 0 140px rgba(var(--glow),.4),inset -30px -50px 90px rgba(4,20,25,.6),inset 18px 18px 50px rgba(255,255,255,.22);animation:br 8s ease-in-out infinite}
+.pearl::before,.pearl::after{content:"";position:absolute;border-radius:50%;border:1px solid var(--line)}
+.pearl::before{inset:-9%}.pearl::after{inset:-22%;opacity:.5}
+@keyframes br{50%{transform:translateY(14px) scale(1.025)}}
+.stm{padding-block:clamp(90px,14vw,200px)}
+.stm p{font:400 clamp(34px,5.8vw,88px)/1.06 var(--serif);letter-spacing:-.02em;max-width:17em;margin:0}
+.stm .w{color:var(--lo);transition:color .35s}.stm .w.on{color:var(--fg)}
+.xp{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,100px);align-items:start}
+.dl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.dl button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);cursor:pointer;font:400 clamp(28px,3.4vw,50px)/1.05 var(--serif);color:var(--mut);transition:color .3s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.dl button small{font:400 14px/1.3 var(--sans);text-align:right;max-width:13em}
+.dl button.act{color:var(--fg);padding-left:18px}
+.dl button:focus-visible{outline:2px solid rgb(var(--glow));outline-offset:2px}
+.card{position:sticky;top:110px}
+.arch{width:100%;max-width:320px;aspect-ratio:4/5;border-radius:999px 999px 28px 28px;background:radial-gradient(90% 70% at 50% 18%,rgba(var(--glow),.5),rgba(var(--glow),.06) 72%),var(--bg);border:1px solid var(--line);display:grid;place-items:center;margin-bottom:28px}
+.arch span{font:italic 400 clamp(80px,9vw,124px)/1 var(--serif);color:var(--fg)}
+.card h3{font:400 clamp(34px,3.6vw,50px)/1.05 var(--serif);margin:0 0 8px}
+.card .role{margin:0;font-weight:500}.card .cr{margin:4px 0 16px;color:var(--mut);font-size:14px;min-height:1em}
+.card .bio{color:var(--mut);max-width:420px;margin:0 0 26px}
+.card.sw .arch span,.card.sw h3,.card.sw .role,.card.sw .cr,.card.sw .bio{animation:swp .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes swp{from{opacity:0;transform:translateY(14px)}}
+@media (max-width:860px){.xp{grid-template-columns:1fr}.card{position:static}.dl button small{display:none}.pearl{width:70vw;right:-22vw;top:3%;opacity:.7}}
+@media (prefers-reduced-motion:reduce){.stm .w{color:var(--fg)}}
+.pg:not(.on){display:none}
+header nav a[aria-current]{color:var(--fg)}
+#wipe{position:fixed;inset:0;background:rgb(var(--glow));z-index:80;transform:translateY(100%);pointer-events:none}
+#wipe.in{transition:transform .5s cubic-bezier(.7,0,.2,1);transform:none}
+#wipe.out{transition:transform .55s cubic-bezier(.7,0,.2,1);transform:translateY(-100%)}
+.tiles a{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:34px 0;border-top:1px solid var(--line);font:400 clamp(44px,8vw,120px)/1 var(--serif);letter-spacing:-.02em;transition:padding .5s cubic-bezier(.2,.8,.2,1),color .3s}
+.tiles a:last-child{border-bottom:1px solid var(--line)}
+.tiles small{font:400 16px/1.4 var(--sans);letter-spacing:0;color:var(--mut);max-width:15em;text-align:right}
+.tiles a:hover{padding-left:26px;color:rgb(var(--glow))}
+.cta2 h2{max-width:none;font-size:clamp(60px,13vw,220px);margin-bottom:44px}
+.lead{font:400 clamp(24px,2.7vw,38px)/1.3 var(--serif);max-width:28em;margin:0 0 70px}
+.abt>div{display:grid;grid-template-columns:1fr 1.1fr;gap:30px;padding:36px 0;border-top:1px solid var(--line)}
+.abt>div:last-child{border-bottom:1px solid var(--line)}
+.abt h3{font:400 clamp(30px,3.6vw,50px)/1.05 var(--serif);margin:0}
+.abt p{margin:0;color:var(--mut);font-size:18px;max-width:30em}
+.frm{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px;max-width:900px}
+.frm label{display:grid;gap:8px;font-size:15px;color:var(--mut)}.frm .wide{grid-column:1/-1}
+.frm input,.frm select,.frm textarea{font:400 19px var(--sans);color:var(--fg);background:transparent;border:0;border-bottom:1px solid var(--line);padding:12px 0;border-radius:0;outline:0;transition:border-color .3s}
+.frm input:focus,.frm select:focus,.frm textarea:focus{border-color:rgb(var(--glow))}
+.frm option{color:#0a1a20}
+@media (max-width:860px){.frm,.abt>div{grid-template-columns:1fr}.tiles small{display:none}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-color:rgba(var(--glow),.5) transparent}
+body{-webkit-tap-highlight-color:transparent}
+a,button,summary,.row{touch-action:manipulation}
+.btn,.row,.dl button{min-height:44px}
+header,.chip{-webkit-backdrop-filter:blur(14px)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(55% 50% at 82% 18%,rgba(var(--glow),.2),transparent 70%),radial-gradient(45% 45% at 8% 92%,rgba(232,201,141,.1),transparent 70%)}
+.mb{display:none;width:44px;height:44px;margin-right:-8px;background:none;border:0;cursor:pointer;position:relative;color:var(--fg)}
+.mb i{position:absolute;left:11px;right:11px;height:1.5px;background:currentColor;transition:transform .35s,top .35s}
+.mb i:first-child{top:18px}.mb i:last-child{top:26px}
+.mb.x i:first-child{top:22px;transform:rotate(45deg)}.mb.x i:last-child{top:22px;transform:rotate(-45deg)}
+.mnu{position:fixed;inset:0;z-index:45;background:var(--bg);padding:calc(96px + env(safe-area-inset-top,0px)) 24px calc(32px + env(safe-area-inset-bottom,0px));display:none;flex-direction:column;overflow-y:auto}
+.mnu.on{display:flex}
+.mnu a{font:400 clamp(44px,13vw,72px)/1.1 var(--serif);padding:10px 0;border-bottom:1px solid var(--line)}
+.mnu a.sm{margin-top:auto;border:0;font:400 17px var(--sans);color:var(--mut);padding-top:34px}
+.ig{display:inline-block;margin:-8px 0 26px;color:var(--mut);text-decoration:underline;text-underline-offset:4px}.ig[hidden]{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}
+.chips button{all:unset;box-sizing:border-box;cursor:pointer;padding:12px 22px;min-height:44px;display:flex;align-items:center;border:1px solid var(--line);border-radius:99px;font-size:16px;transition:background .3s,border-color .3s,color .3s}
+.chips button.act{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chips button:focus-visible{outline:2px solid rgb(var(--glow));outline-offset:3px}
+.res{min-height:150px;border-top:1px solid var(--line)}
+.res>div{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:26px 0;border-bottom:1px solid var(--line);animation:swp .5s both}
+.res h3{font:400 clamp(30px,3.6vw,48px)/1.05 var(--serif);margin:0}.res p{margin:4px 0 0;color:var(--mut)}
+.res>.ph{display:block;color:var(--mut);border:0;font-size:18px}
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font:400 clamp(24px,2.8vw,38px)/1.15 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:300 38px/1 var(--sans);color:rgb(var(--glow));transition:transform .4s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:focus-visible{outline:2px solid rgb(var(--glow));outline-offset:2px}
+.faq p{margin:0 0 28px;color:var(--mut);max-width:40em;font-size:18px}
+.frm select{-webkit-appearance:none;appearance:none;border-radius:0;padding-right:36px;background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 12px) 55%;background-size:6px 6px;background-repeat:no-repeat}
+@media (hover:none){
+.list li:hover:not(.open) .more{grid-template-rows:0fr}
+.list li:hover:not(.open)::after{transform:scaleX(0)}
+.list li:hover:not(.open) h3{transform:none}
+.list li:hover:not(.open) .plus{transform:none;background:none}
+.tiles a:hover{padding-left:0;color:inherit}
+.btn:hover{border-color:var(--line)}.btn.fill:hover{background:var(--fg);border-color:var(--fg);color:var(--bg)}}
+@media (max-width:860px){.mb{display:block}header .wrap{gap:8px}nav{gap:0}nav .btn{padding:10px 18px;font-size:14px}.res>div{align-items:flex-start;flex-direction:column}}
+@media (forced-colors:active){.btn,.chips button{border:1px solid ButtonText}}
+h2{text-wrap:balance}
+.cur{mix-blend-mode:normal}
+.chip{position:static;width:max-content;margin-bottom:26px}
+.dl button{font-size:clamp(26px,2.7vw,40px);transition:color .3s,padding-left .4s cubic-bezier(.2,.8,.2,1)}
+.chips{gap:10px}.chips button{padding:10px 18px;font-size:15px}
+.res{scroll-margin-top:90px}
+@media (max-width:860px){h1{font-size:15vw;line-height:.95}.xp{display:flex;flex-direction:column}.card{order:-1}.arch{max-width:140px;aspect-ratio:1;border-radius:50%;margin-bottom:18px}.arch span{font-size:56px}.card .bio{margin-bottom:20px}}
+.hero .wrap{width:100%}
+.pearl{box-shadow:inset -30px -50px 90px rgba(4,20,25,.6),inset 18px 18px 50px rgba(255,255,255,.22)}
+@media (max-width:860px){.xp{align-items:stretch}}
+.cur{display:none!important}
+#bar{display:none!important}
+.ig{display:inline-flex;align-items:center;min-height:44px;margin:-8px 0 14px}
+@supports not (background:color-mix(in srgb,red,blue)){header{background:var(--bg)}}
+@supports not (height:100svh){.hero{min-height:calc(100vh - 68px)}}
+</style>
+</head>
+<body>
+<div id="bar"></div><div class="cur" id="cur"></div><div id="wipe"></div>
+<header><div class="wrap"><a class="brand" href="#home">Smile-n-Shine</a>
+<nav><a href="#treatments">Treatments</a><a href="#specialists">Specialists</a><a href="#guide">Guide</a><a href="#about">About</a><a class="btn fill mag" href="#contact">Book a visit</a></nav><button class="mb" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnu"><i></i><i></i></button></div></header>
+<div class="mnu" id="mnu"><a href="#home">Home</a><a href="#treatments">Treatments</a><a href="#specialists">Specialists</a><a href="#guide">Patient guide</a><a href="#about">About</a><a href="#contact">Contact</a><a class="sm" href="tel:+918593909192">Call +91 85939 09192</a></div>
+
+<main id="top">
+<div class="hero pg" data-p="home"><canvas id="sp" aria-hidden="true"></canvas><div class="pearl" aria-hidden="true"></div>
+<div class="wrap">
+<div class="chip"><b>4.9</b> on Google from 469 patients</div>
+<h1 class="lit" id="h1"><span><i>Healthy smiles,</i></span><span><i>made to shine.</i></span></h1>
+<div class="heroRow">
+<p>Nine specialists under one roof in Kakkanad, from a gentle check-up to implants and a full smile makeover.</p>
+<div class="cta"><a class="btn fill mag" href="#contact">Book a visit</a><a class="btn mag" href="#specialists">Meet the specialists</a></div>
+</div></div></div>
+
+<div class="mq pg" data-p="home" aria-hidden="true"><div>
+<span>Smile design</span><span>Biomimetic fillings</span><span>Root canal therapy</span><span>Wisdom tooth removal</span><span>Smile correction</span><span>Check-ups and cleaning</span>
+<span>Smile design</span><span>Biomimetic fillings</span><span>Root canal therapy</span><span>Wisdom tooth removal</span><span>Smile correction</span><span>Check-ups and cleaning</span>
+</div></div>
+
+<section class="stm pg" data-p="home"><div class="wrap"><p id="stm">We treat teeth the way a jeweller treats a stone: with patience, a steady hand and a clear picture of the finished piece. Nine specialists, one plan, no guesswork.</p></div></section>
+<section class="pg" data-p="home" style="padding:0 0 clamp(40px,6vw,80px)"><div class="wrap"><div class="tiles"><a href="#treatments"><span>Treatments</span><small>Smile design, implants, root canals and more</small></a><a href="#specialists"><span>Specialists</span><small>Nine experts, one plan for you</small></a><a href="#about"><span>About</span><small>How the clinic works</small></a><a href="#guide"><span>Patient guide</span><small>Find the right specialist for you</small></a></div></div></section>
+<section class="pg" data-p="treatments" id="care"><div class="wrap">
+<h2>Care that begins with listening.</h2>
+<ul class="list">
+<li><button class="row" aria-expanded="false"><h3>Smile design</h3><i class="plus"></i></button><div class="more"><div><p>We plan your smile around your face, your teeth and your occasion, then show you the path before any treatment begins. Popular before weddings and big events.</p></div></div></li>
+<li><button class="row" aria-expanded="false"><h3>Biomimetic fillings</h3><i class="plus"></i></button><div class="more"><div><p>Teeth are rebuilt to copy the strength and flex of the natural tooth, so a repair feels like your own tooth again. Even complex cavities between teeth.</p></div></div></li>
+<li><button class="row" aria-expanded="false"><h3>Root canal therapy</h3><i class="plus"></i></button><div class="more"><div><p>X-ray guided and explained step by step, so you know what we found and why. Comfort comes first, and the goal is always to keep your natural tooth.</p></div></div></li>
+<li><button class="row" aria-expanded="false"><h3>Wisdom tooth removal</h3><i class="plus"></i></button><div class="more"><div><p>A calm, unhurried procedure with clear aftercare, and a call from us afterwards to check how you are healing.</p></div></div></li>
+<li><button class="row" aria-expanded="false"><h3>Smile correction</h3><i class="plus"></i></button><div class="more"><div><p>Gaps, chips, shape and colour, refined with a plan that fits your timeline and your budget.</p></div></div></li>
+<li><button class="row" aria-expanded="false"><h3>Check-ups and cleaning</h3><i class="plus"></i></button><div class="more"><div><p>Regular visits keep small things small. Open seven days a week, with evening slots for people coming from work.</p></div></div></li>
+</ul><p style="margin:56px 0 0"><a class="btn fill mag" href="#contact">Book a visit</a></p></div></section>
+
+<section class="lab pg" data-p="specialists"><div class="wrap">
+<h2>Nine specialists. One plan for you.</h2>
+<div class="xp"><ul class="dl" id="dl"></ul>
+<aside class="card" id="card" aria-live="polite"><div class="arch"><span id="ini"></span></div><h3 id="dn"></h3><p class="role" id="dr"></p><p class="cr" id="dc"></p><p class="bio" id="db"></p><a class="ig" id="dig" href="#" target="_blank" rel="noopener" hidden>View on Instagram</a><a class="btn fill mag" id="dbk" href="https://wa.me/918593909192">Book with this specialist</a></aside></div>
+</div></section>
+
+<section class="pg" data-p="home"><div class="wrap">
+<div class="stats">
+<div><b data-n="4.9" data-d="1">0</b><span>Google rating, earned one patient at a time</span></div>
+<div><b data-n="9">0</b><span>Specialists under one roof, from gum care to implants</span></div>
+<div><b data-n="7">0</b><span>Days a week, open 9:30 AM to 8:00 PM</span></div>
+</div></div></section>
+
+
+<section class="lab pg" data-p="home"><div class="wrap">
+<h2>What patients tell us.</h2>
+<div class="quotes">
+<div class="q"><p>A filling that had failed twice elsewhere finally felt solid, and painless.</p><span>Patient, Google review</span></div>
+<div class="q"><p>I came with a toothache while visiting from abroad and was seen quickly.</p><span>Patient, Google review</span></div>
+<div class="q"><p>They planned my smile design around my wedding date.</p><span>Patient, Google review</span></div>
+</div></div></section>
+
+<section class="pg cta2" data-p="home"><div class="wrap"><h2 class="lit">Ready when you are.</h2><div class="cta"><a class="btn fill mag" href="#contact">Book a visit</a><a class="btn mag" href="#treatments">Explore treatments</a></div></div></section>
+<section class="pg" data-p="contact" id="visit"><div class="wrap visit">
+<div><h2 style="margin-bottom:30px">Come in. We’ll take it from here.</h2>
+<div class="cta"><a class="btn fill mag" href="tel:+918593909192">Call 85939 09192</a><a class="btn mag" href="https://wa.me/918593909192">WhatsApp us</a><a class="btn mag" href="https://www.smilenshinedentalclinic.com/appointment-status">Check request status</a></div></div>
+<div><h4>Clinic hours</h4>
+<dl class="hrs"><dt>Every day</dt><dd>9:30 AM to 8:00 PM</dd><dt>Email</dt><dd style="font-size:17px;overflow-wrap:anywhere">smilenshinecompletedentalcare@gmail.com</dd></dl>
+<h4>Find us</h4><p>Ground floor, Pynadath Building, VSNL Lane, near the Collectorate, Surabhi Nagar, Kakkanad, Kochi 682030</p>
+<a class="btn mag" href="https://maps.app.goo.gl/KqqYMjc8yrpvXmtf6">Open in Google Maps</a></div>
+</div></section>
+<section class="pg" data-p="contact" style="padding-top:0"><div class="wrap">
+<h2>Request an appointment.</h2>
+<form id="bk" class="frm" novalidate>
+<label>Your name<input id="fn" autocomplete="name"></label>
+<label>Phone number<input id="fp" type="tel" autocomplete="tel"></label>
+<label>Specialist<select id="fd"><option>Not sure yet</option></select></label>
+<label>Preferred time<select id="ft"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+<label class="wide">What would you like help with?<textarea id="fm" rows="3"></textarea></label>
+<div class="wide"><button class="btn fill mag" type="submit">Send on WhatsApp</button><p id="fe" class="small" role="status" style="margin:16px 0 0"></p></div>
+</form></div></section>
+<section class="pg" data-p="about"><div class="wrap">
+<h2>A clinic built around explanation.</h2>
+<p class="lead">Smile-n-Shine was founded by Dr. Shine Mary Sam with one mission: exceptional, complete dental care for the people of Kakkanad. Nine specialists now work from one clinic near the Collectorate, so a single plan can cover everything from a check-up to implants.</p>
+<div class="abt">
+<div><h3>We explain before we treat.</h3><p>Every step is shown and discussed first, so you decide with full information.</p></div>
+<div><h3>One plan, many specialists.</h3><p>Gum care, root canals, braces, children’s dentistry and surgery sit under one roof, so your care stays coordinated.</p></div>
+<div><h3>Open when you are free.</h3><p>Every day from 9:30 AM to 8:00 PM, with appointment requests welcome any time.</p></div>
+</div>
+<p style="margin:60px 0 0"><a class="btn fill mag" href="#specialists">Meet the specialists</a></p>
+</div></section>
+<section class="pg" data-p="guide"><div class="wrap">
+<h2>Not sure who to see? Start here.</h2>
+<div class="chips" id="chips" role="group" aria-label="What do you need help with?"></div>
+<div class="res" id="res" aria-live="polite"></div>
+<h2 style="margin:clamp(80px,10vw,140px) 0 30px">Good to know.</h2>
+<div class="faq">
+<details><summary>How do I book an appointment?</summary><p>Send a request through the form on the Contact page, or message the clinic on WhatsApp. Online requests are open around the clock, and you can check the status of a request on the clinic’s booking portal.</p></details>
+<details><summary>When is the clinic open?</summary><p>Every day, Monday to Sunday, from 9:30 AM to 8:00 PM.</p></details>
+<details><summary>Where are you?</summary><p>Ground floor, Pynadath Building, VSNL Lane, near the Collectorate, Kakkanad, Ernakulam 682030.</p></details>
+<details><summary>Can I choose my specialist?</summary><p>Yes. Pick a specialist in the request form, or use the Book with this specialist button on the Specialists page.</p></details>
+<details><summary>Do you treat children?</summary><p>Yes. Dr. Reenu Elizabeth Roy is a pedodontist, a specialist in dental care for children.</p></details>
+<details><summary>What if I don’t know which treatment I need?</summary><p>Choose a general check-up above, or simply tell us what is bothering you in the request form. The team will point you to the right specialist.</p></details>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><p class="big lit" aria-hidden="true">Smile-n-Shine</p>
+<div class="fl"><span>© Smile-n-Shine Complete Dental Care, Kakkanad</span><span><a href="#treatments">Treatments</a> &nbsp; <a href="#specialists">Specialists</a> &nbsp; <a href="#guide">Guide</a> &nbsp; <a href="#about">About</a> &nbsp; <a href="#contact">Contact</a></span><span>Website concept for the clinic’s review</span></div></div></footer>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(pointer:fine)').matches;
+var px=-1,py=-1,mx=0,my=0,moved=false,t0=performance.now();
+addEventListener('pointermove',function(e){if(!moved){cx=e.clientX;cy=e.clientY;mx=e.clientX;my=e.clientY}px=e.clientX;py=e.clientY;moved=true;var c=$('#cur');if(fine){c.classList.add('on')}},{passive:true});
+/* cursor ring */
+var cur=$('#cur'),cx=0,cy=0;
+$$('a,button,input').forEach(function(el){el.addEventListener('pointerenter',function(){cur.classList.add('big')});el.addEventListener('pointerleave',function(){cur.classList.remove('big')})});
+/* magnetic buttons */
+$$('.mag').forEach(function(b){b.addEventListener('pointermove',function(e){if(rm)return;var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.25)+'px,'+((e.clientY-r.top-r.height/2)*.35)+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});
+/* spotlight text */
+var lits=$$('.lit');
+function loop(t){
+ if(fine){cx+=(px-cx)*.2;cy+=(py-cy)*.2;cur.style.transform='translate('+cx+'px,'+cy+'px)'}
+ if(moved){mx+=(px-mx)*.14;my+=(py-my)*.14}
+ lits.forEach(function(el,i){var r=el.getBoundingClientRect();if(r.bottom<-300||r.top>innerHeight+300)return;var x,y;
+  if(moved&&!rm){x=mx-r.left;y=my-r.top}else{var k=(t-t0)/1000+i;x=r.width*(.5+.42*Math.sin(k*.7));y=r.height*(.5+.3*Math.sin(k*.95+1))}
+  el.style.setProperty('--x',x+'px');el.style.setProperty('--y',y+'px')});
+ if(window.__t)window.__t(t);$('#bar').style.transform='scaleX('+(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+')';
+ requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+/* sparkles */
+var cv=$('#sp'),g=cv.getContext('2d'),W,H,P=[],vis=true,dpr=Math.min(2,devicePixelRatio||1);
+function size(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0)}
+size();addEventListener('resize',size);
+for(var i=0;i<70;i++)P.push({x:Math.random(),y:Math.random(),r:Math.random()*1.8+.4,s:Math.random()*.00006+.00002,p:Math.random()*6.3,f:Math.random()*.002+.0008});
+new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+function draw(t){requestAnimationFrame(draw);if(!vis||rm)return;g.clearRect(0,0,W,H);
+ var rgb=getComputedStyle(document.documentElement).getPropertyValue('--glow').trim();
+ P.forEach(function(o){o.y-=o.s*16;if(o.y<-.02)o.y=1.02;var a=(Math.sin(t*o.f+o.p)+1)/2,x=o.x*W,y=o.y*H;
+  if(moved){var dx=x-px,dy=y-(py-cv.getBoundingClientRect().top),d=Math.sqrt(dx*dx+dy*dy);if(d<140){a=Math.min(1,a+(140-d)/100)}}
+  g.beginPath();g.fillStyle='rgba('+rgb+','+(a*.8)+')';g.arc(x,y,o.r*(1+a),0,6.3);g.fill();
+  if(o.r>1.7){g.strokeStyle='rgba('+rgb+','+(a*.5)+')';g.lineWidth=1;g.beginPath();g.moveTo(x-o.r*4*a,y);g.lineTo(x+o.r*4*a,y);g.moveTo(x,y-o.r*4*a);g.lineTo(x,y+o.r*4*a);g.stroke()}})}
+requestAnimationFrame(draw);
+/* treatments */
+$$('.list li').forEach(function(li){var b=li.querySelector('.row');b.addEventListener('click',function(){var o=li.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+/* statement words + pearl */
+var st=$('#stm');st.innerHTML=st.textContent.trim().split(' ').map(function(w){return '<span class="w">'+w+'</span>'}).join(' ');
+var ws=$$('#stm .w'),pe=$('.pearl');
+window.__t=function(t){var r=st.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.85-r.top)/(r.height+innerHeight*.3))),n=rm?ws.length:Math.round(p*ws.length);
+ ws.forEach(function(w,i){w.classList.toggle('on',i<n)});
+ var q=pe.getBoundingClientRect(),x,y;
+ if(moved&&!rm){x=Math.max(.15,Math.min(.6,.5*(mx-q.left)/q.width+.2));y=Math.max(.12,Math.min(.5,.5*(my-q.top)/q.height+.15))}else{x=.32+.06*Math.sin(t/1800);y=.28+.05*Math.cos(t/1400)}
+ pe.style.setProperty('--px',x*100+'%');pe.style.setProperty('--py',y*100+'%')};
+/* specialists */
+var D=[['SM','Dr. Shine Mary Sam','Prosthodontist, smile designer and implantologist','BDS, MDS','Passionate about restoring not only teeth, but the confidence that comes with a healthy, natural-looking smile.','https://www.instagram.com/drshinemarysam'],
+['JJ','Dr. Jehan Koshy Jacob','Maxillofacial surgeon and implantologist','BDS, MDS','An oral and maxillofacial surgeon with a special interest in the surgical management of complex dental and jaw conditions.','https://www.instagram.com/drjehankoshyjacob'],
+['JS','Dr. Jerin Scaria','Root canal and endodontic care','BDS, MDS','Trained at Government Dental College, Jammu and Kashmir. Experienced in endodontics, including periapical cysts, endo-perio lesions and endodontic surgery.'],
+['NB','Dr. Navaneetha B','Dental surgeon','','Dental surgeon at Smile-n-Shine, accepting patients.'],
+['RR','Dr. Reenu Elizabeth Roy','Pedodontist','','Specialist in dental care for children.'],
+['RB','Dr. Rohit B','Orthodontist','','Specialist in straightening teeth and correcting bites.'],
+['SS','Dr. Surya Suprabhan','Periodontist','','Specialist in gum health and the tissues that support your teeth.'],
+['RP','Dr. Resmi P G','Periodontist','','Specialist in gum health and the tissues that support your teeth.'],
+['MS','Dr. Midula Sathyan','General physician','','General physician at Smile-n-Shine, accepting patients.']];
+var dl=$('#dl'),card=$('#card');
+function show(i){var d=D[i];$$('#dl button').forEach(function(b,j){b.classList.toggle('act',j===i);b.setAttribute('aria-pressed',j===i)});
+ $('#ini').textContent=d[0];$('#dn').textContent=d[1];$('#dr').textContent=d[2];$('#dc').textContent=d[3];$('#db').textContent=d[4];var ig=$('#dig');ig.hidden=!d[5];if(d[5])ig.href=d[5];
+ $('#dbk').href='https://wa.me/918593909192?text='+encodeURIComponent('Hello, I’d like to book an appointment with '+d[1]);
+ card.classList.remove('sw');void card.offsetWidth;card.classList.add('sw')}
+D.forEach(function(d,i){var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.innerHTML='<span>'+d[1]+'</span><small>'+d[2]+'</small>';
+ b.addEventListener('click',function(){show(i)});b.addEventListener('focus',function(){show(i)});b.addEventListener('pointerenter',function(){if(fine)show(i)});li.appendChild(b);dl.appendChild(li)});
+show(0);
+/* count up */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var el=e.target,n=+el.dataset.n,d=+(el.dataset.d||0),s=performance.now();
+ (function f(now){var p=Math.min(1,(now-s)/1600),v=n*(1-Math.pow(1-p,4));el.textContent=v.toFixed(d);if(p<1)requestAnimationFrame(f)})(s)})},{threshold:.6});
+$$('[data-n]').forEach(function(el){if(rm){el.textContent=(+el.dataset.n).toFixed(+(el.dataset.d||0))}else io.observe(el)});
+/* appointment form */
+var fd=$('#fd');D.forEach(function(d){var o=document.createElement('option');o.textContent=d[1];fd.appendChild(o)});
+$('#bk').addEventListener('submit',function(e){e.preventDefault();var n=$('#fn').value.trim(),p=$('#fp').value.trim(),fe=$('#fe');
+ if(!n||p.replace(/\D/g,'').length<10){fe.textContent='Add your name and a 10-digit phone number so the clinic can call you back.';return}
+ var m='Hello, I\u2019d like to request an appointment.\nName: '+n+'\nPhone: '+p+'\nSpecialist: '+fd.value+'\nPreferred time: '+$('#ft').value+($('#fm').value.trim()?'\nReason: '+$('#fm').value.trim():''),u='https://wa.me/918593909192?text='+encodeURIComponent(m);
+ fe.innerHTML='Opening WhatsApp. If nothing opens, <a href="'+u+'" target="_blank" rel="noopener" style="text-decoration:underline">tap here</a>.';window.open(u,'_blank','noopener')});
+/* router */
+var pg=$$('.pg'),TT={home:'Smile-n-Shine Complete Dental Care, Kakkanad',treatments:'Treatments | Smile-n-Shine',specialists:'Specialists | Smile-n-Shine',about:'About | Smile-n-Shine',contact:'Book a visit | Smile-n-Shine',guide:'Patient guide | Smile-n-Shine'},wp=$('#wipe'),mn=$('#top');
+mn.tabIndex=-1;
+function route(first){var h=(location.hash||'#home').slice(1);if(!TT[h])h='home';
+ function apply(){pg.forEach(function(e){e.classList.toggle('on',e.dataset.p===h)});
+  $$('header nav a:not(.btn)').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  document.title=TT[h];var de=document.documentElement;de.style.scrollBehavior='auto';scrollTo(0,0);de.style.scrollBehavior='';size();if(!first)mn.focus({preventScroll:true})}
+ if(first||rm){apply();return}
+ wp.className='in';setTimeout(function(){apply();wp.className='out';setTimeout(function(){wp.className=''},560)},500)}
+addEventListener('hashchange',function(){route(false)});route(true);
+/* mobile menu */
+var mb=$('#mb'),mnu=$('#mnu');
+function menu(o){mnu.classList.toggle('on',o);mb.setAttribute('aria-expanded',o);mb.classList.toggle('x',o);document.body.style.overflow=o?'hidden':''}
+mb.addEventListener('click',function(){menu(!mnu.classList.contains('on'))});
+$$('#mnu a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+addEventListener('resize',function(){if(innerWidth>860)menu(false)});
+/* specialist finder */
+var F=[['Smile makeover or crowns',[0]],['Missing tooth or implants',[0,1]],['Root canal or deep cavity',[2]],['Wisdom tooth or jaw surgery',[1]],['Braces or crooked teeth',[5]],['Bleeding or sore gums',[6,7]],['My child\u2019s teeth',[4]],['A general check-up',[3]]],res=$('#res'),chips=$('#chips');
+function find(k){$$('#chips button').forEach(function(b,j){b.classList.toggle('act',j===k);b.setAttribute('aria-pressed',j===k)});res.innerHTML='';
+ F[k][1].forEach(function(i){var d=D[i],row=document.createElement('div'),tx=document.createElement('div'),h=document.createElement('h3'),p=document.createElement('p'),a=document.createElement('a');
+  h.textContent=d[1];p.textContent=d[2];tx.appendChild(h);tx.appendChild(p);a.className='btn mag';a.textContent='Request a visit';a.target='_blank';a.rel='noopener';
+  a.href='https://wa.me/918593909192?text='+encodeURIComponent('Hello, I\u2019d like to book an appointment with '+d[1]);row.appendChild(tx);row.appendChild(a);res.appendChild(row)});if(innerWidth<=860)res.scrollIntoView({behavior:'smooth',block:'start'})}
+F.forEach(function(f,k){var b=document.createElement('button');b.type='button';b.textContent=f[0];b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){find(k)});chips.appendChild(b)});
+res.innerHTML='<div class="ph">Choose what fits, and we\u2019ll point you to the right specialist.</div>';
+})();
+</script>
+</body>
+</html>
